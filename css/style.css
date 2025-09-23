@@ -1,0 +1,21 @@
+.skill-bar {
+    transition: width 1.5s ease-in-out;
+}
+
+.dark .vanta-bg {
+    background-color: #111827 !important;
+}
+
+.light .vanta-bg {
+    background-color: #f3f4f6 !important;
+}
+
+.chart-container {
+    position: relative;
+    height: 300px;
+    width: 100%;
+}
+
+.company {
+    max-width: 300px;
+}
