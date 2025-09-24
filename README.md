@@ -40,34 +40,10 @@ Hi there! 👋 I’m **Jomo Lumina**, a passionate full-stack developer with exp
 
 ---
 
-## 📂 Projects Highlights
-
-### 1. **ZUCT Timetable Platform**
-
-* Full-stack web application for academic scheduling.
-* Built with React, Node.js, GraphQL, and MongoDB.
-* Features: real-time updates, filtering, and user-friendly UI.
-
-### 2. **Loan Management System**
-
-* Backend system to manage loans, track repayments, and handle error reporting.
-* C# .NET Core with PostgreSQL.
-* Comprehensive error handling and logging implemented.
-
-### 3. **Power Icons Project**
-
-* Real-time power usage tracking platform.
-* Integrated AWS IoT for device monitoring.
-* Frontend dashboard built with React, realtime updates with WebSockets.
-
-*(More projects can be found in the `projects` folder.)*
-
----
-
 ## 🌐 Connect with Me
 
 * LinkedIn: [https://www.linkedin.com/in/jomo-lumina-758445377/](https://www.linkedin.com/in/jomo-lumina-758445377/)
-* Portfolio: [https://jomo.vercel.app](https://jomo.vercel.app)
+* Portfolio: [jomo-lumina.vercel.app](jomo-lumina.vercel.app)
 * Email: `luminajomo@gmail.com`
 
 ---
